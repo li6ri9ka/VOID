@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: VOID
+
+window:
+  width: 1200
+  height: 800
+  minWidth: 900
+  minHeight: 600
+  title: "VOID Messenger"
+
+theme:
+  primary: "#7b68ee"
+  background: "#1a1a2e"
+  surface: "#16213e"
+  border: "#0f3460"
+  textPrimary: "#ffffff"
+  textSecondary: "#888888"
+  online: "#00d26a"
+  messageBubble: "#2d3748"

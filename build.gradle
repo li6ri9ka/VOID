@@ -1,0 +1,55 @@
+plugins {
+	id 'java'
+	id 'application'
+	id 'org.springframework.boot' version '3.4.1'
+	id 'io.spring.dependency-management' version '1.1.7'
+}
+
+group = 'com.example'
+version = '0.0.1-SNAPSHOT'
+description = 'A decentralized messenger VOID'
+
+java {
+	toolchain {
+		languageVersion = JavaLanguageVersion.of(21)
+	}
+}
+
+application {
+	mainClass.set('com.example.VOID.GUI.MainApp')
+}
+
+repositories {
+	mavenCentral()
+}
+
+def javafxPath = '/Users/li6ri9ka/Documents/javafx-sdk-21.0.9/lib'
+
+dependencies {
+	// Spring Boot
+	implementation 'org.springframework.boot:spring-boot-starter'
+	testImplementation 'org.springframework.boot:spring-boot-starter-test'
+	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+
+	// JavaFX - локальные файлы
+	implementation files("${javafxPath}/javafx.base.jar")
+	implementation files("${javafxPath}/javafx.controls.jar")
+	implementation files("${javafxPath}/javafx.graphics.jar")
+	implementation files("${javafxPath}/javafx.fxml.jar")
+
+	// Ikonli - иконки для JavaFX
+	implementation 'org.kordamp.ikonli:ikonli-javafx:12.3.1'
+	implementation 'org.kordamp.ikonli:ikonli-feather-pack:12.3.1'
+}
+
+run {
+	jvmArgs = [
+			'--module-path', javafxPath,
+			'--add-modules', 'javafx.controls,javafx.fxml,javafx.graphics'
+	]
+}
+
+tasks.named('test') {
+	useJUnitPlatform()
+}
+

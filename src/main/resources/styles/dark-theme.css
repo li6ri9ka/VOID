@@ -1,0 +1,447 @@
+/* Root */
+.root-container {
+    -fx-background-color: #121212;
+}
+
+* {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+/* Left Panel */
+.left-panel {
+    -fx-background-color: #1a1a1a;
+    -fx-border-color: #333333;
+    -fx-border-width: 0 1 0 0;
+}
+
+.logo {
+    -fx-text-fill: #4a0e6e;
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 0 10 0;
+    -fx-alignment: center;
+}
+
+.search-box {
+    -fx-background-color: #121212;
+    -fx-background-radius: 20;
+    -fx-padding: 8 15;
+    -fx-alignment: center-left;
+}
+
+.search-field {
+    -fx-background-color: transparent;
+    -fx-text-fill: #ffffff;
+    -fx-prompt-text-fill: #888888;
+    -fx-border-width: 0;
+    -fx-font-size: 14px;
+}
+
+.contact-scroll {
+    -fx-background: transparent;
+    -fx-background-color: transparent;
+}
+
+.contact-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+
+.contact-list {
+    -fx-background-color: transparent;
+    -fx-padding: 10 0;
+}
+
+.contact-item {
+    -fx-background-color: transparent;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+}
+
+.contact-item-selected {
+    -fx-background-color: #2a2a2a;
+    -fx-border-color: #4a0e6e;
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+}
+
+.contact-item-hover {
+    -fx-background-color: #252525;
+    -fx-background-radius: 10;
+}
+
+.avatar {
+    -fx-fill: linear-gradient(to bottom right, #2e0854, #4a0e6e);
+}
+
+.avatar-small {
+    -fx-fill: linear-gradient(to bottom right, #2e0854, #4a0e6e);
+}
+
+.avatar-large {
+    -fx-fill: linear-gradient(to bottom right, #2e0854, #4a0e6e);
+}
+
+.status-online {
+    -fx-fill: #00d26a;
+    -fx-stroke: #1a1a1a;
+    -fx-stroke-width: 2;
+}
+
+.status-online-large {
+    -fx-fill: #00d26a;
+    -fx-stroke: #1a1a1a;
+    -fx-stroke-width: 3;
+}
+
+.contact-name {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.contact-time {
+    -fx-text-fill: #888888;
+    -fx-font-size: 11px;
+}
+
+.contact-last-message {
+    -fx-text-fill: #888888;
+    -fx-font-size: 12px;
+}
+
+/* Center Panel */
+.center-panel {
+    -fx-background-color: #121212;
+}
+
+.chat-header {
+    -fx-background-color: #1a1a1a;
+    -fx-border-color: #333333;
+    -fx-border-width: 0 0 1 0;
+}
+
+.header-name {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.header-status {
+    -fx-text-fill: #00d26a;
+    -fx-font-size: 12px;
+}
+
+.header-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #888888;
+    -fx-font-size: 18px;
+    -fx-cursor: hand;
+}
+
+.header-btn:hover {
+    -fx-text-fill: #ffffff;
+}
+
+.messages-scroll {
+    -fx-background: #121212;
+    -fx-background-color: #121212;
+}
+
+.messages-scroll > .viewport {
+    -fx-background-color: #121212;
+}
+
+.messages-area {
+    -fx-background-color: #121212;
+}
+
+/* Messages */
+.message-incoming {
+    -fx-background-color: #2a2a2a;
+    -fx-background-radius: 15 15 15 5;
+}
+
+.message-outgoing {
+    -fx-background-color: #2d0a38;
+    -fx-background-radius: 15 15 5 15;
+}
+
+.message-text {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14px;
+}
+
+.message-text-outgoing {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14px;
+}
+
+.message-time {
+    -fx-text-fill: #666666;
+    -fx-font-size: 11px;
+    -fx-padding: 0 5;
+}
+
+/* File Message */
+.file-message {
+    -fx-background-color: #2a2a2a;
+    -fx-background-radius: 15;
+}
+
+.file-icon {
+    -fx-background-color: #e74c3c;
+    -fx-background-radius: 5;
+}
+
+.file-icon-text {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+
+.file-name {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 13px;
+}
+
+.file-size {
+    -fx-text-fill: #888888;
+    -fx-font-size: 11px;
+}
+
+.download-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #888888;
+    -fx-font-size: 16px;
+    -fx-cursor: hand;
+}
+
+.download-btn:hover {
+    -fx-text-fill: #4a0e6e;
+}
+
+/* Input Area */
+.input-area {
+    -fx-background-color: #1a1a1a;
+    -fx-border-color: #333333;
+    -fx-border-width: 1 0 0 0;
+}
+
+.attach-btn, .emoji-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #888888;
+    -fx-font-size: 18px;
+    -fx-cursor: hand;
+}
+
+.attach-btn:hover {
+    -fx-text-fill: #4a0e6e;
+}
+
+.emoji-btn:hover {
+    -fx-text-fill: #ffcc00;
+}
+
+.message-input {
+    -fx-background-color: #121212;
+    -fx-background-radius: 25;
+    -fx-text-fill: #ffffff;
+    -fx-prompt-text-fill: #888888;
+    -fx-padding: 12 20;
+    -fx-font-size: 14px;
+    -fx-border-width: 0;
+}
+
+.message-input:focused {
+    -fx-background-color: #121212;
+    -fx-border-color: #4a0e6e;
+    -fx-border-width: 1;
+    -fx-border-radius: 25;
+}
+
+.send-btn {
+    -fx-background-color: #4a0e6e;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 16px;
+    -fx-background-radius: 50%;
+    -fx-min-width: 40;
+    -fx-min-height: 40;
+    -fx-cursor: hand;
+}
+
+.send-btn:hover {
+    -fx-background-color: #2e0854;
+}
+
+/* Right Panel */
+.right-panel {
+    -fx-background-color: #1a1a1a;
+    -fx-border-color: #333333;
+    -fx-border-width: 0 0 0 1;
+}
+
+.profile-name {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.profile-status {
+    -fx-text-fill: #00d26a;
+    -fx-font-size: 13px;
+}
+
+.badge-internet {
+    -fx-background-color: #121212;
+    -fx-text-fill: #00d26a;
+    -fx-font-size: 11px;
+    -fx-padding: 5 10;
+    -fx-background-radius: 15;
+    -fx-border-color: #00d26a;
+    -fx-border-radius: 15;
+    -fx-border-width: 1;
+}
+
+.badge-admin {
+    -fx-background-color: #00d26a;
+    -fx-text-fill: #000000;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 5 12;
+    -fx-background-radius: 15;
+}
+
+/* AI Section */
+.ai-section {
+    -fx-padding: 20 0 0 0;
+}
+
+.ai-title {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 10 0;
+}
+
+.ai-btn {
+    -fx-background-color: #2a2a2a;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 13px;
+    -fx-padding: 12 15;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.ai-btn:hover {
+    -fx-background-color: #3a3a3a;
+}
+
+/* ScrollBar */
+.scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 8;
+}
+
+.scroll-bar:vertical .track {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #444444;
+    -fx-background-radius: 4;
+}
+
+.scroll-bar:vertical .thumb:hover {
+    -fx-background-color: #4a0e6e;
+}
+
+/* Focus removal */
+.button:focused, .text-field:focused {
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+/* Auth View */
+.auth-container {
+    -fx-background-color: #121212;
+}
+
+.auth-logo {
+    -fx-text-fill: #4a0e6e;
+    -fx-font-size: 48px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 20 0;
+}
+
+.auth-title {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.auth-subtitle {
+    -fx-text-fill: #888888;
+    -fx-font-size: 14px;
+    -fx-padding: 0 0 20 0;
+}
+
+.auth-input-container {
+    -fx-background-color: #1a1a1a;
+    -fx-background-radius: 10;
+    -fx-border-color: #333333;
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+}
+
+.auth-input {
+    -fx-background-color: transparent;
+    -fx-text-fill: #ffffff;
+    -fx-prompt-text-fill: #888888;
+    -fx-font-size: 14px;
+    -fx-border-width: 0;
+}
+
+.auth-submit-btn {
+    -fx-background-color: #4a0e6e;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-padding: 15 30;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+}
+
+.auth-submit-btn:hover {
+    -fx-background-color: #2e0854;
+}
+
+.auth-switch-text {
+    -fx-text-fill: #888888;
+    -fx-font-size: 13px;
+}
+
+.auth-switch-link {
+    -fx-text-fill: #4a0e6e;
+    -fx-font-size: 13px;
+    -fx-border-width: 0;
+}
+
+.auth-switch-link:hover {
+    -fx-text-fill: #6a1b9a;
+}
+
+/* Logout Button */
+.logout-btn {
+    -fx-background-color: #2a2a2a;
+    -fx-text-fill: #888888;
+    -fx-font-size: 13px;
+    -fx-padding: 12 15;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-alignment: center-left;
+}
+
+.logout-btn:hover {
+    -fx-background-color: #3a3a3a;
+    -fx-text-fill: #ffffff;
+}
